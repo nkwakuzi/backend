@@ -1,5 +1,6 @@
 const Product=require('../models/product.model.js')
 
+
 const getProducts= async(req,res)=>{
     const Get=await  Product.find({})
     res.status(201).json(Get) 

@@ -4,7 +4,7 @@ const productSchema=  mongoose.Schema({
 
   name:{
        type:String,
-       requied:[true,'please name is required'] 
+       require:[true,'please name is required'] 
   },
   quantity:{
     type:Number,
@@ -21,4 +21,4 @@ const productSchema=  mongoose.Schema({
 
 )
 const product=mongoose.model("product",productSchema)
-module.exports=product 
+module.exports=product

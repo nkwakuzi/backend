@@ -1,8 +1,10 @@
 const express=require('express')
 const app=express()
-const Product=require('./models/product.model')
+// const Product=require('./models/product.model')
 const mongoose=require('mongoose') 
 const productRoute=require('./routes/product.routes')
+// const USer=require('./models/user.model')
+const userRoute=require('./routes/user.routes')
 
 // middleware
 
@@ -12,6 +14,7 @@ app.use(express.urlencoded({extended:false}))
 //routes
 
 app.use('/api/products',productRoute)
+app.use('/api/users',userRoute)
 
 // db connection
 
